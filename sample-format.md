@@ -1,6 +1,6 @@
     below is sample format
 
-title
+Title
 ======================
 
 * menu1
